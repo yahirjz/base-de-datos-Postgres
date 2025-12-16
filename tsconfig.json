@@ -1,0 +1,8 @@
+{
+    "compilerOptions": {
+        "target": "ESnext",
+        "module": "commonjs",
+        "moduleResolution": "node",
+        "esModuleInterop": true
+    }
+}
